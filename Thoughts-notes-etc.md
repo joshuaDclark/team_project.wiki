@@ -1,14 +1,18 @@
 Welcome to the team_project wiki!
 
+_Notes by Lucas_
+
 Hey guys started this wiki for our notes, ideas, discussions if needed. I will try and begin laying out my vision for the pay it forward idea. 
 
 As a business, I want to be able to search for local Pay-it-forward chains in my community. I want to go to a website and see a nice landing page with popular chains across the country. There should be a search bar to search by zip code, city, state, or chain name. The results should show chains in a users zip code as well as surrounding zip code based on search criteria. I also as a business want to be able to initiate a new chain. To initiate a chain, there should be a form to fill out with the name of the chain, location, duration of the chain and a description of the chain. 
 
 ----------
+_Josh's note_
 
 The goal is to promote the action of local businesses initiating a chain in paying their gift forward, the object must be tangible (i.e. gift cards, gift certificates, doughnuts, coffee, etc...) and be hand-delivered by the contributor. The mission of this project is to support a giving chain that overflows into several businesses all over the US to demonstrate kindness and goodwill towards humanity, especially businesses that have suffered the financial impact of the 2020 Covid-19 pandemic.
 
 ----------
+_Added by Josh_
 
 MVP Note:
 
