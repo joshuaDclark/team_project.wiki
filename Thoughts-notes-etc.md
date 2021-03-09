@@ -6,6 +6,10 @@ As a business, I want to be able to search for local Pay-it-forward chains in my
 
 ----------
 
+The goal is to promote the action of local businesses initiating a chain in paying their gift forward, the object must be tangible (i.e. gift cards, gift certificates, doughnuts, coffee, etc...) and be hand-delivered by the contributor. The mission of this project is to support a giving chain that overflows into several businesses all over the US to demonstrate kindness and goodwill towards humanity, especially businesses that have suffered the financial impact of the 2020 Covid-19 pandemic.
+
+----------
+
 MVP Note:
 
 user/business goes to the website --> 
