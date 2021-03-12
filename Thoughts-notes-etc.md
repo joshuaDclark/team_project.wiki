@@ -34,3 +34,5 @@ user/business(now contributor) becomes responsible for contribution to local bus
 _Lucas's Notes 3/10_
 
 Do we need to at least gather an email address from the chain creator and each contributor? Josh and I agreed that creating an account isn't a necessity because it will be too much data to store on a database. 
+
+Should we, and if yes how would we, prevent individuals not associated with a business from contributing?
