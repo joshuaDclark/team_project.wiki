@@ -36,3 +36,13 @@ _Lucas's Notes 3/10_
 Do we need to at least gather an email address from the chain creator and each contributor? Josh and I agreed that creating an account isn't a necessity because it will be too much data to store on a database. 
 
 Should we, and if yes how would we, prevent individuals not associated with a business from contributing?
+
+----------
+_Jeff's Notes 3/13_
+
+Adding possible fix for verification and keeping individuals from ruining the experience.  Mentioned utilizing a custom QR code that can be scanned by the recipient once they get their goods.  This affords us the opportunity to 
+
+- bring the recipient to our site so that they can also keep the chain going or start a new chain
+- also allows us to utilize the QR code to verify receipt of the original sent goods
+
+Hopefully this will not only increase the numbers of users to our site, but also increase the odds of the chains continuing as it creates a loop of giving and receiving.
