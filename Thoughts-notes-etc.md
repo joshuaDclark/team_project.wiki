@@ -46,3 +46,7 @@ Adding possible fix for verification and keeping individuals from ruining the ex
 - also allows us to utilize the QR code to verify receipt of the original sent goods
 
 Hopefully this will not only increase the numbers of users to our site, but also increase the odds of the chains continuing as it creates a loop of giving and receiving.
+
+To implement our QR code I believe this would work awesome for us and allow us to put a logo inside as well for brand recognition if we wanted.
+
+> https://github.com/kozakdenys/qr-code-styling 
