@@ -50,3 +50,24 @@ Hopefully this will not only increase the numbers of users to our site, but also
 To implement our QR code I believe this would work awesome for us and allow us to put a logo inside as well for brand recognition if we wanted.
 
 > https://github.com/kozakdenys/qr-code-styling 
+
+--------
+
+
+_Josh's Notes 3/22_ 
+
+We have collectively decided to pivot, as we feel like this idea is a product that is too dependent on the end-user, with no way to track the "pay it forward" chain, and will require intensive marketing. Our user story is what really clarified this issue and we have learned the importance of having a user story when building an MVP.
+
+##### PIVOT
+
+For some time now, Emmett has been talking about building out a Coder Dad's site, and after some discussion on the direction of Coder Dad's, it would an excellent experience to build a scalable MVP of the website.
+
+Jeff was chatting with Jerome Hardway when Hardaway made the suggestion "Why not have a site built by dads for dads?" 
+
+It seems that there is validation from others in the tech space, that this is the open-source project to move forward with.
+
+With a scalable site, we can later add features that really make this a place for coder dads to build relationships, find resources, and contribute their skills to gain experience in an open-source technical project.
+
+Emmett mentioned how Dev.to started as a small group project and they now have acquired Code Newbies, really, the sky is the limit here.
+
+**What are your thoughts?**
