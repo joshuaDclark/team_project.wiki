@@ -60,7 +60,7 @@ We have collectively decided to pivot, as we feel like this idea is a product th
 
 ##### PIVOT
 
-For some time now, Emmett has been talking about building out a Coder Dad's site, and after some discussion on the direction of Coder Dad's, it would an excellent experience to build a scalable MVP of the website.
+For some time now, Emmett has been talking about building out a Coder Dad's site, and after some discussion on the direction of Coder Dad's, we feel that it would be an excellent experience to build a scalable MVP of the website.
 
 Jeff was chatting with Jerome Hardway when Hardaway made the suggestion "Why not have a site built by dads for dads?" 
 
